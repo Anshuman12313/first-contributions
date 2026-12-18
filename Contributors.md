@@ -245,7 +245,6 @@ David Dorian
 - [Abraham Andres Valeriano Mamani](https://github.com/abrahanv60-bit) - Mi primera contribución en GitHub.
 - [Pacleb Germin](https://github.com/jaxpacleb) - my contribution
 - [Venugopala-V](https://www.linkedin.com/in/venugopala-v)
-- [Anshuman Rajpoot](https://github.com/Anshuman12313) - Hello!! this is my first contribution.
 - [huiren789](https://github.com/huiren789)
 - [MattyS2609](https://github.com/MattyS2609) - my first contribution to an open source project
 - [sanchezmochales](https://github.com/sanchezmochales) - My first open source contribution
@@ -360,6 +359,7 @@ dudpatil07 i am so happy for my first contribution
 - [krongster](https://github.com/zzhliu05) - Hello world!
 - [way22419-prog](https://github.com/way22419-prog)
 - [Keethapriyan.dev]https://github.com/KEETHAPRIYAN-CSE - while(True): "Stay Hard!!!"
+- [Anshuman Rajpoot](https://github.com/Anshuman12313) - first contribution done.
 - [Rithu Varshini](https://github.com/rithuvarshiniudhayakumar-oss) - My first open source contribution
 - [VishalRaaj DND](https://github.com/vishal-raaj-dnd) - One Step At a Time...
 [khinthet](https://github.com/khinthet-192)
